@@ -2,7 +2,7 @@
 
 A student-maintained guide to the generative AI tools, student offers, courses, and campus guidance available to Rutgers students. It is not affiliated with or endorsed by Rutgers University.
 
-**Site:** <https://trian27.github.io/RutgersAIResources/>
+**Site:** <https://triandnguyen.com/RutgersAIResources/>
 
 ## Contents
 
