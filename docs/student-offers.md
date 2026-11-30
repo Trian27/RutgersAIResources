@@ -2,7 +2,7 @@
 title: Student offers
 nav_order: 3
 description: "Free and discounted AI plans for verified students, and free tiers worth knowing."
-last_modified_date: 2026-11-30
+last_modified_date: 2026-10-28
 ---
 
 # Student offers
@@ -47,6 +47,6 @@ No verification needed. Free plans have lower usage limits and may not include t
 | [Claude](https://claude.com/pricing) | Chat on web, desktop, and mobile, with web search, file creation, code execution, memory, and Artifacts |
 | [Perplexity](https://www.perplexity.ai/) | Unlimited basic searches with cited sources, plus a few Pro searches |
 | [Google Colab](https://colab.research.google.com/) and [Kaggle](https://www.kaggle.com/code) | Free notebooks with limited GPU time. See [Coding and data](coding.md#free-gpus-and-notebooks). |
-| [StudyArena](https://studyarena.com) | Compare three AI explanations for a study question, vote, and reveal the models. Free personal account required. |
+| [StudyArena](https://studyarena.com/pricing) | Compare three AI explanations for a study question, vote, and reveal the models. Free personal account required. Prompts and attachments go to multiple AI providers. We recommend leaving out sensitive information. |
 
 You already have Microsoft Copilot Chat, Google Gemini, and Gemini Notebook through Rutgers, with better data protections than their personal free plans. See [Rutgers tools](rutgers-tools.md).
