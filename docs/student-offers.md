@@ -34,7 +34,6 @@ These are personal accounts, not Rutgers accounts, so Rutgers' data protections 
 
 Some vendors run seasonal promotions instead of standing student plans. Old blog posts often advertise offers that have already ended.
 
-- **ChatGPT Plus:** OpenAI's [fall 2026 offer for U.S. students](https://help.openai.com/en/articles/20001493-chatgpt-back-to-school-offer-for-students) has a claim deadline of **October 31, 2026**.
 - **Cursor:** The free year of Cursor Pro for students is no longer listed. [Cursor's student page](https://cursor.com/students) now points to promotions at campus and online events.
 - **Colab Pro:** The free year of Colab Pro for U.S. university students is ["no longer available for new signups"](https://research.google.com/colaboratory/faq.html).
 
