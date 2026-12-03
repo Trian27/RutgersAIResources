@@ -20,9 +20,9 @@ back_to_top_text: "Back to top"
 
 aux_links:
   "Suggest a resource":
-    - "https://github.com/Trian27/RutgersAIResources/issues/new/choose"
+    - "https://github.com/triandnguyen/RutgersAIResources/issues/new/choose"
   "GitHub":
-    - "https://github.com/Trian27/RutgersAIResources"
+    - "https://github.com/triandnguyen/RutgersAIResources"
 aux_links_new_tab: true
 
 last_edit_timestamp: true
@@ -30,7 +30,7 @@ last_edit_time_format: "%B %-d, %Y"
 
 gh_edit_link: true
 gh_edit_link_text: "Edit this page on GitHub"
-gh_edit_repository: "https://github.com/Trian27/RutgersAIResources"
+gh_edit_repository: "https://github.com/triandnguyen/RutgersAIResources"
 gh_edit_branch: "main"
 gh_edit_source: docs
 gh_edit_view_mode: "tree"

@@ -10,7 +10,7 @@ accept = ["200..=299", "403", "429"]
 exclude = [
   # Pages behind a login or that need JavaScript to render.
   '^https://github\.com/settings/',
-  '^https://github\.com/Trian27/RutgersAIResources/issues/new',
+  '^https://github\.com/triandnguyen/RutgersAIResources/issues/new',
   # Fails over HTTP/2 in lychee but loads in browsers and curl.
   '^https://gemini\.google\.com/$',
   # Example local preview URL in the contributing guide.

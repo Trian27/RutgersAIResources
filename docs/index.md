@@ -55,4 +55,4 @@ Details and links are on [Using AI responsibly](responsible-use.md).
 
 ## Contributing
 
-Found a broken link, an expired offer, or a resource we should add? [Open an issue](https://github.com/Trian27/RutgersAIResources/issues/new/choose) or see [Contributing](contributing.md).
+Found a broken link, an expired offer, or a resource we should add? [Open an issue](https://github.com/triandnguyen/RutgersAIResources/issues/new/choose) or see [Contributing](contributing.md).

@@ -18,13 +18,13 @@ This site stays useful only if it stays current. Corrections and suggestions are
 
 ## Suggest a resource or report a problem
 
-[Open an issue](https://github.com/Trian27/RutgersAIResources/issues/new/choose) and include a link to the official page that supports the change. This works for new resources, broken links, expired offers, and outdated instructions.
+[Open an issue](https://github.com/triandnguyen/RutgersAIResources/issues/new/choose) and include a link to the official page that supports the change. This works for new resources, broken links, expired offers, and outdated instructions.
 
 ## Edit a page
 
 Each page has an **Edit this page on GitHub** link at the bottom. To make a change:
 
-1. Fork the [repository](https://github.com/Trian27/RutgersAIResources) and edit the Markdown file under `docs/`.
+1. Fork the [repository](https://github.com/triandnguyen/RutgersAIResources) and edit the Markdown file under `docs/`.
 2. Update `last_modified_date` in the page's front matter to the date you checked the facts.
 3. Open a pull request that says what changed and links to the sources.
 
